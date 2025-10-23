@@ -101,7 +101,7 @@ func detectMemcgAccounting() error {
 //
 // Requires CAP_SYS_RESOURCE on kernels < 5.11.
 func RemoveMemlock() error {
-	if haveMemcgAccounting == nil {
+	/*if haveMemcgAccounting == nil {
 		return nil
 	}
 
@@ -117,6 +117,6 @@ func RemoveMemlock() error {
 	if err := unix.Prlimit(0, unix.RLIMIT_MEMLOCK, &newLimit, nil); err != nil {
 		return fmt.Errorf("failed to set memlock rlimit: %w", err)
 	}
-
+*/
 	return nil
 }
